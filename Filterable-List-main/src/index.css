@@ -1,0 +1,24 @@
+/* src/index.css */
+/* copy the styles variable contents (from your current App) or paste this compact CSS */
+:root{
+  --max-width:1200px;
+  --bg:#f7f7fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#2563eb;
+  --border:#e6e7eb;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; margin:0; background:var(--bg);; transition: background 180ms ease}
+body.scrolled{background:#fff}
+.container{max-width:var(--max-width); margin:28px auto; padding:20px}
+.h1{font-size:22px; font-weight:700}
+.sub{color:var(--muted); font-size:13px}
+.card{background:var(--card); padding:14px; border:1px solid var(--border); border-radius:12px; box-shadow:0 4px 10px rgba(15,23,42,0.04)}
+.input, .select, .num{width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--border); font-size:14px; background:#fff}
+.small{font-size:13px; color:var(--muted)}
+.btn{background:transparent; border:1px solid var(--border); padding:8px 12px; border-radius:8px; cursor:pointer}
+.products-grid{display:grid; gap:16px; grid-template-columns:repeat(1, minmax(0,1fr))}
+@media(min-width:640px){ .products-grid{grid-template-columns:repeat(2, minmax(0,1fr));} }
+@media(min-width:1200px){ .products-grid{grid-template-columns:repeat(3, minmax(0,1fr));} }
